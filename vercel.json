@@ -1,0 +1,20 @@
+{
+  "version": 2,
+  "public": ".",
+  "buildCommand": "echo 'Static site - no build required'",
+  "outputDirectory": ".",
+  "routes": [
+    {
+      "src": "/assets/(.*)",
+      "dest": "/assets/$1"
+    },
+    {
+      "src": "/(.*)\\.html",
+      "dest": "/$1.html"
+    },
+    {
+      "src": "/(.*)",
+      "dest": "/index.html"
+    }
+  ]
+}

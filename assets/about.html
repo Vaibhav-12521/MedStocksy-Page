@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html class="scroll-smooth" lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Medstocksy - Pharmacy Management Software</title>
+    <meta name="description" content="Learn about Medstocksy, India's premier pharmacy inventory management system and CRM platform. Built specifically for pharmacies, medical stores, and healthcare retailers.">
+    <meta name="keywords" content="about medstocksy, pharmacy software company, medical store management, pharmacy crm, inventory management india, pharmacy management software">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://medstocksy.vercel.app/dashboard/assets/about.html">
+    <link rel="icon" type="image/png" href="./logo/medstocky.png">
+    <link href="https://fonts.googleapis.com" rel="preconnect"/>
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;500;700&amp;display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#0066FF", 
+                        "secondary": "#EFF4FB",
+                        "success": "#05CD99",
+                        "warning": "#FFB547",
+                        "danger": "#EE5D50",
+                        "surface-dark": "#242d52",
+                        "text-main": "#2B3674",
+                        "text-muted": "#A3AED0",
+                    },
+                    fontFamily: {
+                        "display": ["DM Sans", "sans-serif"],
+                        "sans": ["DM Sans", "sans-serif"]
+                    }
+                },
+            },
+        }
+    </script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 1, 'wght' 500, 'GRAD' 0, 'opsz' 24;
+        }
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #F4F7FE; }
+        ::-webkit-scrollbar-thumb { background: #A3AED0; border-radius: 10px; }
+        .dark ::-webkit-scrollbar-track { background: #1a2847; }
+        .dark ::-webkit-scrollbar-thumb { background: #4a5f7f; }
+        html { scroll-snap-type: y proximity; scroll-behavior: smooth; }
+        .animate-slide-up { animation: slideUp 0.6s ease-out forwards; }
+        @keyframes slideUp { from { opacity: 0; transform: translateY(30px); } to { opacity: 1; transform: translateY(0); } }
+        .glass {
+            background: rgba(255, 255, 255, 0.35);
+            backdrop-filter: blur(20px) saturate(180%);
+            -webkit-backdrop-filter: blur(20px) saturate(180%);
+            border: 1px solid rgba(255, 255, 255, 0.5);
+            box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.15), inset 0 1px 0 0 rgba(255, 255, 255, 0.6);
+        }
+        .dark .glass { background: rgba(36, 45, 82, 0.55); border: 1px solid rgba(255, 255, 255, 0.2); box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.2), inset 0 1px 0 0 rgba(255, 255, 255, 0.15); }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(20px) saturate(180%);
+            -webkit-backdrop-filter: blur(20px) saturate(180%);
+            border: 1px solid rgba(255, 255, 255, 0.7);
+            box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.1);
+        }
+        .dark .glass-card { background: rgba(36, 45, 82, 0.8); border: 1px solid rgba(255, 255, 255, 0.1); box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3); }
+    </style>
+</head>
+<body class="bg-[#F4F7FE] dark:bg-[#1a2847] text-text-main font-sans antialiased overflow-x-hidden selection:bg-primary selection:text-white relative">
+    <div class="fixed top-0 left-0 w-full h-full overflow-hidden -z-10 pointer-events-none">
+        <div class="absolute top-[-10%] left-[-10%] w-[40%] h-[40%] bg-primary/20 rounded-full blur-[120px] animate-pulse"></div>
+        <div class="absolute bottom-[-10%] right-[-10%] w-[40%] h-[40%] bg-success/15 rounded-full blur-[120px] animate-pulse" style="animation-duration: 4s"></div>
+        <div class="absolute top-[20%] right-[-5%] w-[30%] h-[30%] bg-warning/10 rounded-full blur-[100px]"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="glass dark:glass rounded-2xl md:rounded-full px-3 sm:px-5 md:px-8 py-2 sm:py-2.5 md:py-3 flex items-center justify-between w-full max-w-[98%] sm:max-w-[95%] xl:max-w-7xl transition-all duration-300 shadow-lg shadow-primary/5 dark:shadow-primary/10 fixed top-0 left-0 right-0 z-50 m-2 sm:m-3 md:m-4 left-1/2 -translate-x-1/2">
+        <div class="flex items-center gap-3 sm:gap-4 min-w-fit">
+            <a href="../index.html" class="flex items-center gap-3 no-underline">
+                <img src="./logo/medstocky.png" alt="Medstocksy logo" class="h-9 sm:h-10 md:h-11 w-auto rounded-md shadow-sm"/>
+                <div class="flex flex-col leading-none">
+                    <span class="text-sm sm:text-base md:text-lg lg:text-xl font-black tracking-tight text-text-main dark:text-white">Medstocksy</span>
+                    <span class="text-[7px] sm:text-[8px] md:text-[9px] font-bold uppercase tracking-widest" style="background: linear-gradient(135deg, #7B5CFA 0%, #6A4DE6 50%, #4F3CC9 100%); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; color: transparent;">Pharmacy Tech</span>
+                </div>
+            </a>
+        </div>
+        <div class="hidden lg:flex items-center gap-6 xl:gap-10">
+            <a class="text-xs xl:text-sm font-semibold text-text-muted hover:text-primary transition-all duration-300 hover:scale-105 relative group whitespace-nowrap" href="../index.html">
+                Home
+                <span class="absolute bottom-0 left-0 w-0 h-0.5 bg-gradient-to-r from-primary to-success group-hover:w-full transition-all duration-300"></span>
+            </a>
+        </div>
+        <div class="flex items-center gap-1.5 sm:gap-2 md:gap-3 ml-auto sm:ml-4">
+            <button id="theme-toggle" class="p-1.5 sm:p-2 md:p-2.5 rounded-lg md:rounded-xl glass dark:glass text-text-main dark:text-white hover:text-primary hover:bg-white/50 dark:hover:bg-white/10 transition-all duration-300 group shrink-0">
+                <span id="theme-toggle-dark-icon" class="material-symbols-outlined hidden text-lg sm:text-xl group-hover:scale-125 transition-transform">dark_mode</span>
+                <span id="theme-toggle-light-icon" class="material-symbols-outlined hidden text-lg sm:text-xl group-hover:scale-125 transition-transform">light_mode</span>
+            </button>
+            <a href="../index.html" class="bg-gradient-to-r from-primary to-primary/80 hover:from-blue-600 hover:to-primary text-white px-3 sm:px-4 md:px-5 lg:px-7 py-1.5 sm:py-2 md:py-2.5 lg:py-3 rounded-full text-[10px] sm:text-xs md:text-sm font-bold transition-all hover:scale-110 active:scale-95 shadow-lg shadow-primary/40 hover:shadow-primary/60 flex items-center gap-1 lg:gap-1.5 shrink-0 whitespace-nowrap">
+                <span class="material-symbols-outlined text-base sm:text-lg">launch</span>
+                <span class="hidden sm:inline">Get Started</span>
+            </a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="min-h-[50vh] flex items-center justify-center pt-32 md:pt-24 pb-12 md:pb-16 px-4 md:px-8">
+        <div class="max-w-[95%] xl:max-w-7xl mx-auto w-full text-center">
+            <div class="space-y-4 md:space-y-6 animate-slide-up">
+                <div class="inline-flex items-center gap-2 px-3 md:px-4 py-1 rounded-full glass text-success dark:text-green-300 text-[10px] md:text-[11px] font-bold uppercase tracking-widest">
+                    <span class="w-1.5 h-1.5 md:w-2 md:h-2 rounded-full bg-success animate-pulse"></span>
+                    Our Story
+                </div>
+                <h1 class="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-black leading-tight sm:leading-[1.1] tracking-tighter text-text-main dark:text-white">
+                    About<span style="background: linear-gradient(135deg, #05CD99 0%, #00B388 50%, #008F71 100%); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; color: transparent;"> Medstocksy</span>
+                </h1>
+                <p class="text-sm md:text-base lg:text-lg text-text-muted dark:text-gray-300 leading-relaxed max-w-2xl mx-auto font-medium opacity-90">
+                    Empowering Indian pharmacies with modern inventory management and CRM solutions.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Content Section -->
+    <section class="py-12 md:py-16 lg:py-20 px-4 md:px-8">
+        <div class="max-w-4xl mx-auto">
+            <div class="glass-card rounded-3xl p-8 md:p-12">
+                <div class="space-y-8 text-text-main dark:text-gray-300">
+                    <div class="pb-8 border-b border-gray-200 dark:border-gray-700">
+                        <h2 class="text-2xl font-bold text-text-main dark:text-white mb-4">Our Mission</h2>
+                        <p>Medstocksy is built with a singular mission: to revolutionize how Indian pharmacies and medical stores manage their inventory. We provide a comprehensive platform that simplifies inventory tracking, streamlines sales processes, enhances customer relationships, and generates insightful business reports.</p>
+                    </div>
+                    
+                    <div class="pb-8 border-b border-gray-200 dark:border-gray-700">
+                        <h2 class="text-2xl font-bold text-text-main dark:text-white mb-4">Our Vision</h2>
+                        <p>We envision a future where every pharmacy in India—regardless of size—has access to enterprise-grade technology. Through Medstocksy, we aim to eliminate operational inefficiencies and empower pharmacy owners to focus on what matters most: exceptional healthcare services and customer care.</p>
+                    </div>
+
+                    <div class="pb-8">
+                        <h2 class="text-2xl font-bold text-text-main dark:text-white mb-6">Why Choose Medstocksy?</h2>
+                        <div class="grid md:grid-cols-2 gap-4">
+                            <div class="flex gap-3">
+                                <div class="w-6 h-6 bg-success/20 rounded-lg flex items-center justify-center flex-shrink-0 mt-0.5">
+                                    <span class="text-success text-sm">✓</span>
+                                </div>
+                                <div>
+                                    <h3 class="font-semibold text-text-main dark:text-white">Built for Pharmacies</h3>
+                                    <p class="text-sm text-text-muted dark:text-gray-400">Designed specifically for Indian pharmacy businesses with local compliance and best practices.</p>
+                                </div>
+                            </div>
+                            <div class="flex gap-3">
+                                <div class="w-6 h-6 bg-success/20 rounded-lg flex items-center justify-center flex-shrink-0 mt-0.5">
+                                    <span class="text-success text-sm">✓</span>
+                                </div>
+                                <div>
+                                    <h3 class="font-semibold text-text-main dark:text-white">Easy to Use</h3>
+                                    <p class="text-sm text-text-muted dark:text-gray-400">Intuitive interface that requires minimal training—staff can start using it immediately.</p>
+                                </div>
+                            </div>
+                            <div class="flex gap-3">
+                                <div class="w-6 h-6 bg-success/20 rounded-lg flex items-center justify-center flex-shrink-0 mt-0.5">
+                                    <span class="text-success text-sm">✓</span>
+                                </div>
+                                <div>
+                                    <h3 class="font-semibold text-text-main dark:text-white">Comprehensive Analytics</h3>
+                                    <p class="text-sm text-text-muted dark:text-gray-400">Real-time insights and detailed reports to drive smarter business decisions.</p>
+                                </div>
+                            </div>
+                            <div class="flex gap-3">
+                                <div class="w-6 h-6 bg-success/20 rounded-lg flex items-center justify-center flex-shrink-0 mt-0.5">
+                                    <span class="text-success text-sm">✓</span>
+                                </div>
+                                <div>
+                                    <h3 class="font-semibold text-text-main dark:text-white">24/7 Support</h3>
+                                    <p class="text-sm text-text-muted dark:text-gray-400">Dedicated customer support team ready to assist you anytime.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mt-12 p-6 rounded-2xl bg-gradient-to-r from-primary/5 to-success/5 border border-primary/20 dark:border-primary/30">
+                        <div class="flex gap-3">
+                            <span class="text-primary flex-shrink-0 mt-0.5 text-lg">🚀</span>
+                            <div>
+                                <p class="font-semibold text-text-main dark:text-white mb-2">Made in India for India</p>
+                                <p class="text-sm text-text-muted dark:text-gray-300">Medstocksy is proudly developed by a team of Indian entrepreneurs and engineers who understand the unique challenges of the Indian healthcare retail sector.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <main class="pt-24 pb-12">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-white dark:bg-[#242d52] rounded-3xl p-8 md:p-12 shadow-lg dark:shadow-xl">
+                <h1 class="text-4xl md:text-5xl font-bold text-text-main dark:text-white mb-8">About MedStocksy</h1>
+                
+                <div class="space-y-8 text-text-main dark:text-gray-300">
+                    <div>
+                        <h2 class="text-2xl font-bold text-text-main dark:text-white mb-4">About MedStocksy - Smart Pharmacy Inventory Management & CRM Platform</h2>
+                        <p>MedStocksy is a cloud-based pharmacy inventory management system and customer relationship management (CRM) platform designed specifically for pharmacies, medical stores, and healthcare retailers across India. Since our launch, we've been committed to transforming how pharmacies manage their operations—from stock tracking to customer relationships—with an intelligent, user-friendly platform built by pharmacy professionals, for pharmacy professionals.</p>
+                        
+                        <p class="mt-4">We understand the unique challenges that pharmacy owners and managers face daily: managing thousands of medicine SKUs, preventing stock-outs and wastage, tracking expiry dates across multiple batches, maintaining patient records, and building long-term customer loyalty. MedStocksy is the pharmacy management software that solves all of these problems in one integrated platform.</p>
+                    </div>
+
+                    <div>
+                        <h2 class="text-2xl font-bold text-text-main dark:text-white mb-4">Our Mission</h2>
+                        <p>Our mission is to empower Indian pharmacies with smart technology that simplifies inventory management, strengthens customer relationships, and drives business growth. We believe every pharmacy—whether it's a small independent shop or a larger chain—deserves access to enterprise-grade tools without the complexity or cost.</p>
+                        
+                        <p class="mt-4">By automating manual processes and providing real-time insights, we help pharmacy owners save time, reduce errors, prevent revenue loss, and focus on what matters most: serving their patients better.</p>
+                    </div>
+
+                    <div>
+                        <h2 class="text-2xl font-bold text-text-main dark:text-white mb-4">What Makes MedStocksy Different</h2>
+                        <p>Unlike generic inventory management software, MedStocksy is purpose-built for pharmacies. Every feature, every workflow, and every decision we make considers the specific needs of pharmacy operations.</p>
+                        
+                        <div class="mt-4">
+                            <h3 class="text-xl font-bold text-text-main dark:text-white mb-3">Smart Pharmacy Inventory Tracking</h3>
+                            <p>Our core strength is real-time pharmacy stock management. MedStocksy helps you:</p>
+                            <ul class="list-disc list-inside text-text-main dark:text-gray-300 space-y-1 ml-2 mt-2">
+                                <li>Monitor medicine stock levels 24/7 from any device</li>
+                                <li>Receive automatic low-stock alerts before you run out of critical medications</li>
+                                <li>Track expiry dates and batch numbers automatically—preventing expired medicine sales and stock wastage</li>
+                                <li>Manage multi-warehouse or multi-store inventory from a centralized dashboard</li>
+                            </ul>
+                            
+                            <p class="mt-3">For pharmacies managing hundreds or thousands of products, this real-time visibility eliminates the guesswork and prevents costly stockouts that lose sales and disappoint patients.</p>
+                        </div>
+                        
+                        <div class="mt-6">
+                            <h3 class="text-xl font-bold text-text-main dark:text-white mb-3">Advanced Customer Relationship Management</h3>
+                            <p>What sets MedStocksy apart is our integrated pharmacy CRM system paired with an industry-first feature: WhatsApp prescription refill reminders. This is something no other pharmacy management software offers.</p>
+                            
+                            <p class="mt-3">Our customer relationship management features include:</p>
+                            <ul class="list-disc list-inside text-text-main dark:text-gray-300 space-y-1 ml-2 mt-2">
+                                <li>Complete customer profiles with full purchase history, medication preferences, and prescription details</li>
+                                <li>Smart prescription tracking that remembers what medicines patients buy regularly and how often they refill</li>
+                                <li>Automated WhatsApp refill reminders that remind patients when their medications are due for refill—driving repeat sales automatically</li>
+                                <li>Personalized patient communication that builds trust and loyalty without any additional effort from your staff</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div>
+                        <h2 class="text-2xl font-bold text-text-main dark:text-white mb-4">Why WhatsApp Prescription Reminders Matter</h2>
+                        <p>Patients often forget when to refill their regular medications. With MedStocksy's unique WhatsApp prescription reminder system, you can:</p>
+                        <ul class="list-disc list-inside text-text-main dark:text-gray-300 space-y-1 ml-2 mt-2">
+                            <li>Automatically send timely refill reminders to patients based on their prescription frequency</li>
+                            <li>Increase customer lifetime value by ensuring patients never miss a refill</li>
+                            <li>Build stronger relationships through personalized, helpful communication</li>
+                            <li>Reduce manual follow-up calls and SMS costs</li>
+                            <li>Improve medication compliance and patient health outcomes</li>
+                        </ul>
+                        
+                        <p class="mt-4">This feature alone has helped our pharmacy users increase their repeat customer revenue by an average of 12-15%. No other pharmacy software platform offers this level of integrated prescription management and patient communication.</p>
+                    </div>
+
+                    <div>
+                        <h2 class="text-2xl font-bold text-text-main dark:text-white mb-4">Key Features of Our Pharmacy Inventory Management System</h2>
+                        <div class="space-y-4">
+                            <div>
+                                <h3 class="text-xl font-bold text-text-main dark:text-white">Real-Time Stock & Expiry Management</h3>
+                                <ul class="list-disc list-inside text-text-main dark:text-gray-300 space-y-1 ml-2 mt-2">
+                                    <li>Instant stock level updates with every sale and return</li>
+                                    <li>Automatic expiry date tracking and alerts</li>
+                                    <li>Batch number management for regulatory compliance</li>
+                                    <li>Low-stock alerts to prevent stockouts</li>
+                                </ul>
+                            </div>
+                            
+                            <div>
+                                <h3 class="text-xl font-bold text-text-main dark:text-white">Pharmacy CRM & Customer Management</h3>
+                                <ul class="list-disc list-inside text-text-main dark:text-gray-300 space-y-1 ml-2 mt-2">
+                                    <li>Build detailed customer profiles automatically</li>
+                                    <li>Track prescription history and medication preferences</li>
+                                    <li>Manage both long-term chronic patients and one-time customers</li>
+                                    <li>Segment customers for targeted communication</li>
+                                </ul>
+                            </div>
+                            
+                            <div>
+                                <h3 class="text-xl font-bold text-text-main dark:text-white">WhatsApp Integration & Automated Refill Alerts</h3>
+                                <ul class="list-disc list-inside text-text-main dark:text-gray-300 space-y-1 ml-2 mt-2">
+                                    <li>Send WhatsApp prescription reminders automatically</li>
+                                    <li>Schedule refill alerts based on medicine frequency</li>
+                                    <li>Increase patient compliance and repeat sales</li>
+                                    <li>Reduce manual follow-up work for your team</li>
+                                </ul>
+                            </div>
+                            
+                            <div>
+                                <h3 class="text-xl font-bold text-text-main dark:text-white">Complete Billing & Sales Management</h3>
+                                <ul class="list-disc list-inside text-text-main dark:text-gray-300 space-y-1 ml-2 mt-2">
+                                    <li>Fast, GST-compliant invoicing</li>
+                                    <li>Automatic medicine pricing and margins</li>
+                                    <li>Link every sale to patient profiles</li>
+                                    <li>Track sales trends and high-performing products</li>
+                                </ul>
+                            </div>
+                            
+                            <div>
+                                <h3 class="text-xl font-bold text-text-main dark:text-white">Advanced Pharmacy Analytics & Reporting</h3>
+                                <ul class="list-disc list-inside text-text-main dark:text-gray-300 space-y-1 ml-2 mt-2">
+                                    <li>Sales reports with profit margins</li>
+                                    <li>Inventory forecasting to optimize stock levels</li>
+                                    <li>Customer activity and retention analytics</li>
+                                    <li>Product-level performance insights</li>
+                                </ul>
+                            </div>
+                            
+                            <div>
+                                <h3 class="text-xl font-bold text-text-main dark:text-white">Mobile & Desktop Accessibility</h3>
+                                <ul class="list-disc list-inside text-text-main dark:text-gray-300 space-y-1 ml-2 mt-2">
+                                    <li>Manage your pharmacy from anywhere, anytime</li>
+                                    <li>Full functionality on mobile devices and tablets</li>
+                                    <li>Cloud-based platform—no complex installation</li>
+                                    <li>Works seamlessly across multiple devices and users</li>
+                                </ul>
+                            </div>
+                            
+                            <div>
+                                <h3 class="text-xl font-bold text-text-main dark:text-white">Role-Based Access Control</h3>
+                                <ul class="list-disc list-inside text-text-main dark:text-gray-300 space-y-1 ml-2 mt-2">
+                                    <li>Multiple user accounts with customized permissions</li>
+                                    <li>Separate access for owners, managers, and staff</li>
+                                    <li>Maintain data security while enabling team collaboration</li>
+                                    <li>Audit trails for compliance and training</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div>
+                        <h2 class="text-2xl font-bold text-text-main dark:text-white mb-4">Who Uses MedStocksy</h2>
+                        <p>MedStocksy serves hundreds of pharmacies across India, from small independent medical shops to larger multi-store chains. Our users include:</p>
+                        <ul class="list-disc list-inside text-text-main dark:text-gray-300 space-y-1 ml-2 mt-2">
+                            <li>Independent pharmacy owners managing 1-2 stores</li>
+                            <li>Medical shop managers in busy urban areas</li>
+                            <li>Multi-location pharmacy chains</li>
+                            <li>Hospital and clinic pharmacies</li>
+                            <li>Pharmacy chains with 50-5,000 inventory items</li>
+                        </ul>
+                        
+                        <p class="mt-4">Whether you're managing a high-volume urban pharmacy or a community medical shop in smaller towns, MedStocksy scales with your business.</p>
+                    </div>
+
+                    <div>
+                        <h2 class="text-2xl font-bold text-text-main dark:text-white mb-4">Why Pharmacies Choose MedStocksy</h2>
+                        <ul class="list-disc list-inside text-text-main dark:text-gray-300 space-y-2 ml-2 mt-2">
+                            <li><span class="font-semibold">Saves Time & Reduces Manual Work</span> Manual inventory tracking in notebooks, spreadsheets, or basic systems wastes hours every week. MedStocksy automates routine tasks—from stock updates to refill reminders—freeing up your staff to focus on customer service.</li>
+                            <li><span class="font-semibold">Prevents Revenue Loss Through Stock-Outs</span> Missing out on sales because you're out of stock directly impacts your bottom line. Our real-time inventory system ensures you always know what's available, preventing missed sales opportunities.</li>
+                            <li><span class="font-semibold">Reduces Stock Wastage & Expired Medicine</span> Every expired medicine that sits on your shelf is lost revenue. Automatic expiry tracking alerts you months in advance, ensuring you can sell medicines before they expire.</li>
+                            <li><span class="font-semibold">Builds Long-Term Customer Loyalty</span> Patients appreciate timely refill reminders that help them stay compliant with their medications. Our WhatsApp reminder system transforms one-time buyers into repeat customers—proven to increase customer lifetime value by 12-15%.</li>
+                            <li><span class="font-semibold">Makes Better Business Decisions</span> Our analytics and reporting features give you insights into what's selling, what's not, profit margins by product category, and which customers drive the most revenue. Data-driven decisions help you stock smarter and grow faster.</li>
+                            <li><span class="font-semibold">Simple, No-Nonsense Pricing</span> We believe powerful pharmacy software shouldn't cost a fortune. Our plans start at just ₹349/month for professionals—with unlimited products, WhatsApp CRM, and inventory forecasting. Annual plans offer 20% savings.</li>
+                        </ul>
+                    </div>
+
+                    <div>
+                        <h2 class="text-2xl font-bold text-text-main dark:text-white mb-4">Our Commitment to Your Pharmacy</h2>
+                        <p>At MedStocksy, we're not just building software—we're building a partner for your pharmacy's success. Here's what we commit to:</p>
+                        <ul class="list-disc list-inside text-text-main dark:text-gray-300 space-y-2 ml-2 mt-2">
+                            <li><span class="font-semibold">Security & Data Privacy</span> Your pharmacy data and patient information are protected with enterprise-grade security. We comply with Indian data protection laws and never share your data with third parties.</li>
+                            <li><span class="font-semibold">Continuous Improvement</span> We regularly update our platform with new features based on feedback from pharmacy owners and managers. Your success directly influences our product roadmap.</li>
+                            <li><span class="font-semibold">Dedicated Support</span> Our support team understands pharmacy operations because we've worked with hundreds of pharmacies. We're here to help you get the most from MedStocksy.</li>
+                            <li><span class="font-semibold">Transparent Pricing</span> No hidden fees. No surprise charges. Our pricing is straightforward and predictable—so you always know exactly what you're paying for.</li>
+                        </ul>
+                    </div>
+
+                    <div>
+                        <h2 class="text-2xl font-bold text-text-main dark:text-white mb-4">The MedStocksy Difference in Numbers</h2>
+                        <ul class="list-disc list-inside text-text-main dark:text-gray-300 space-y-1 ml-2 mt-2">
+                            <li>2,000+ active pharmacies trust MedStocksy for their daily operations</li>
+                            <li>84% customer retention rate (12% higher than industry average) through our WhatsApp refill system</li>
+                            <li>5,400+ medicine catalog items supported across our platform</li>
+                            <li>892+ daily WhatsApp alerts helping patients remember their refills</li>
+                            <li>1,250+ average daily transactions processed by our pharmacy users</li>
+                        </ul>
+                    </div>
+
+                    <div>
+                        <h2 class="text-2xl font-bold text-text-main dark:text-white mb-4">Getting Started With Pharmacy Inventory Management</h2>
+                        <p>Switching to MedStocksy takes less than an hour. There's no complex setup, no lengthy onboarding—just quick registration, a few minutes of configuration, and you're ready to start managing your pharmacy smarter.</p>
+                        
+                        <p class="mt-4">Whether you're currently using spreadsheets, a basic POS system, or another pharmacy management platform, MedStocksy makes the transition seamless. We even help you import your existing product catalog.</p>
+                    </div>
+
+                    <div>
+                        <h2 class="text-2xl font-bold text-text-main dark:text-white mb-4">About Pharmacy Inventory Management & Why It Matters</h2>
+                        <p>Pharmacy inventory management isn't just about tracking stock—it's about optimizing your entire business. An effective pharmacy stock management system helps you:</p>
+                        <ul class="list-disc list-inside text-text-main dark:text-gray-300 space-y-1 ml-2 mt-2">
+                            <li>Improve cash flow by preventing capital tied up in excess inventory</li>
+                            <li>Increase sales through better stock availability and customer follow-up</li>
+                            <li>Reduce losses from expired medicines and stock discrepancies</li>
+                            <li>Enhance patient satisfaction with timely medication availability</li>
+                            <li>Streamline compliance with proper record-keeping and GST billing</li>
+                        </ul>
+                        
+                        <p class="mt-4">Modern pharmacies need more than a basic POS system—they need an integrated pharmacy management platform that handles inventory, customer relationships, and business analytics in one place. That's exactly what MedStocksy delivers.</p>
+                    </div>
+
+                    <div class="bg-primary-light dark:bg-blue-900/30 p-6 rounded-lg border-l-4 border-primary">
+                        <h3 class="text-xl font-bold text-text-main dark:text-white mb-2">Ready to transform your pharmacy with intelligent inventory management and customer relationship tools?</h3>
+                        <p class="text-lg text-text-main dark:text-gray-300"><span class="font-bold">Get Started with MedStocksy Today</span></p>
+                        <p class="mt-2 text-text-main dark:text-gray-300">MedStocksy is proudly built for Indian pharmacies, by pharmacy professionals. Trusted by pharmacy owners across India for smart inventory management, pharmaceutical CRM, and prescription refill automation.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="relative py-12 md:py-14 lg:py-16 px-4 md:px-8 pb-8 md:pb-10 bg-gradient-to-b from-white via-blue-50/30 to-purple-50/20 dark:from-surface-dark dark:via-blue-900/10 dark:to-purple-900/10">
+        <div class="absolute inset-0 overflow-hidden pointer-events-none -z-10">
+            <div class="absolute top-0 right-0 w-96 h-96 bg-gradient-to-br from-purple-200/20 to-pink-200/10 rounded-full blur-3xl -translate-y-1/2 translate-x-1/3"></div>
+            <div class="absolute bottom-0 left-0 w-80 h-80 bg-gradient-to-tr from-blue-200/15 to-purple-200/10 rounded-full blur-3xl translate-y-1/2 -translate-x-1/4"></div>
+        </div>
+        <div class="max-w-[95%] xl:max-w-7xl mx-auto relative z-10">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 md:gap-10 lg:gap-12 mb-10 pb-10 border-b border-gray-200/60 dark:border-white/10">
+                <div class="flex flex-col items-start gap-6">
+                    <div class="flex items-center gap-2 sm:gap-3 md:gap-4">
+                        <img src="./logo/medstocky.png" alt="Medstocksy logo" class="h-8 w-8 sm:h-10 sm:w-10 md:h-12 md:w-12 lg:h-14 lg:w-14 rounded-lg hover:scale-110 transition-transform duration-300"/>
+                        <span class="text-base sm:text-lg md:text-xl lg:text-2xl font-black text-text-main dark:text-white">Medstocksy</span>
+                    </div>
+                </div>
+                <div class="flex flex-col gap-6">
+                    <h4 class="text-sm font-bold text-text-main dark:text-white uppercase tracking-wider">Resources</h4>
+                    <div class="flex flex-col gap-3">
+                        <a href="privacy.html" class="text-sm text-text-muted dark:text-gray-400 hover:text-purple-600 dark:hover:text-purple-300 transition-all duration-300 font-medium hover:translate-x-1 inline-block">Privacy Policy</a>
+                        <a href="terms.html" class="text-sm text-text-muted dark:text-gray-400 hover:text-purple-600 dark:hover:text-purple-300 transition-all duration-300 font-medium hover:translate-x-1 inline-block">Terms of Service</a>
+                        <a href="cancellation.html" class="text-sm text-text-muted dark:text-gray-400 hover:text-purple-600 dark:hover:text-purple-300 transition-all duration-300 font-medium hover:translate-x-1 inline-block">Refund & Cancellation</a>
+                    </div>
+                </div>
+                <div class="flex flex-col gap-6">
+                    <h4 class="text-sm font-bold text-text-mainl̥ō dark:text-white uppercase tracking-wider">Contact</h4>
+                    <div class="flex flex-col gap-4">
+                        <a href="tel:+918881865349" class="flex items-start gap-3 group">
+                            <div class="w-5 h-5 rounded-lg bg-gradient-to-br from-purple-200 to-pink-200 dark:from-purple-500/30 dark:to-pink-500/30 flex items-center justify-center flex-shrink-0 mt-0.5 group-hover:scale-110 transition-transform">
+                                <svg class="w-3 h-3" fill="currentColor" viewBox="0 0 20 20" style="background: linear-gradient(135deg, #7B5CFA 0%, #6A4DE6 50%, #4F3CC9 100%); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent;"><path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773c.058.3.102.605.102.924 0 1.69.956 3.16 2.363 3.915.1.056.206.106.312.152 1.407.756 2.364 2.225 2.364 3.915 0 .319-.044.624-.102.924l1.548.773a1 1 0 01.54 1.06l-.74 4.435a1 1 0 01-.986.836H3a1 1 0 01-1-1V3z"/></svg>
+                            </div>
+                            <div class="flex flex-col">
+                                <p class="text-xs font-bold text-text-muted dark:text-gray-400 uppercase tracking-wide">Phone</p>
+                                <p class="text-sm text-text-muted dark:text-gray-400 group-hover:text-purple-600 dark:group-hover:text-purple-300 transition-colors">+91 88818 65349</p>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+                <div class="flex flex-col gap-6">
+                    <h4 class="text-sm font-bold text-text-main dark:text-white uppercase tracking-wider">Services</h4>
+                    <div class="flex flex-col gap-3">
+                        <a href="#" class="text-sm text-text-muted dark:text-gray-400 hover:text-purple-600 dark:hover:text-purple-300 transition-all duration-300 font-medium hover:translate-x-1 inline-block">Inventory Management</a>
+                        <a href="#" class="text-sm text-text-muted dark:text-gray-400 hover:text-purple-600 dark:hover:text-purple-300 transition-all duration-300 font-medium hover:translate-x-1 inline-block">Direct Alert</a>
+                    </div>
+                </div>
+            </div>
+            <div class="h-[1px] bg-gradient-to-r from-transparent via-gray-300/50 dark:via-white/10 to-transparent mb-8"></div>
+            <div class="flex flex-col gap-8 items-center">
+                <div class="flex flex-col sm:flex-row items-center justify-center gap-2 sm:gap-3 md:gap-4">
+                    <img src="./logo/medstocky.png" alt="Medstocksy logo" class="h-10 w-10 sm:h-12 sm:w-12 md:h-16 md:w-16 lg:h-20 lg:w-20 rounded-lg flex-shrink-0"/>
+                    <h4 class="text-3xl sm:text-4xl md:text-5xl lg:text-7xl font-black text-text-main dark:text-white text-center sm:text-left">Medstocksy</h4>
+                </div>
+                <div class="flex flex-col md:flex-row justify-center items-center gap-4 text-xs md:text-sm text-center">
+                    <p class="text-text-muted dark:text-gray-400 font-medium">© 2026 Medstocksy Private Limited. All rights reserved.</p>
+                    <p class="text-text-muted dark:text-gray-400 font-medium">Crafted by <span class="text-purple-600 dark:text-purple-300 font-bold">Medstocksy</span> | Powered by <span class="bg-gradient-to-r from-purple-600 to-pink-600 dark:from-purple-400 dark:to-pink-400 bg-clip-text text-transparent font-bold">Intelligence & Intuition</span></p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        var themeToggleBtn = document.getElementById('theme-toggle');
+        var themeToggleDarkIcon = document.getElementById('theme-toggle-dark-icon');
+        var themeToggleLightIcon = document.getElementById('theme-toggle-light-icon');
+
+        if (document.documentElement.classList.contains('dark')) {
+            themeToggleLightIcon.classList.remove('hidden');
+        } else {
+            themeToggleDarkIcon.classList.remove('hidden');
+        }
+
+        themeToggleBtn.addEventListener('click', function() {
+            themeToggleDarkIcon.classList.toggle('hidden');
+            themeToggleLightIcon.classList.toggle('hidden');
+
+            if (localStorage.getItem('color-theme')) {
+                if (localStorage.getItem('color-theme') === 'light') {
+                    document.documentElement.classList.add('dark');
+                    localStorage.setItem('color-theme', 'dark');
+                } else {
+                    document.documentElement.classList.remove('dark');
+                    localStorage.setItem('color-theme', 'light');
+                }
+            } else {
+                if (document.documentElement.classList.contains('dark')) {
+                    document.documentElement.classList.remove('dark');
+                    localStorage.setItem('color-theme', 'light');
+                } else {
+                    document.documentElement.classList.add('dark');
+                    localStorage.setItem('color-theme', 'dark');
+                }
+            }
+        });
+    </script>
+</body>
+</html>

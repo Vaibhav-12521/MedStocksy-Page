@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html class="scroll-smooth" lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>Privacy & Policy - Medstocksy | Data Protection</title>
+    <link rel="icon" type="image/png" href="./logo/medstocky.png">
+    <link href="https://fonts.googleapis.com" rel="preconnect"/>
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;500;700&amp;family=Spline+Sans:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#0066FF", 
+                        "primary-light": "#E0E8FF",
+                        "secondary": "#EFF4FB",
+                        "success": "#05CD99",
+                        "success-light": "#E6F7F1",
+                        "warning": "#FFB547",
+                        "warning-light": "#FFF7E4",
+                        "danger": "#EE5D50",
+                        "danger-light": "#FEEFEF",
+                        "background-light": "#F4F7FE",
+                        "background-dark": "#1a2847",
+                        "surface-light": "#ffffff",
+                        "surface-dark": "#242d52",
+                        "text-main": "#2B3674",
+                        "text-muted": "#A3AED0",
+                        "accent-blue": "#E9EDF7",
+                    },
+                    fontFamily: {
+                        "display": ["DM Sans", "sans-serif"],
+                        "sans": ["DM Sans", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "1rem", "lg": "1.5rem", "xl": "2rem", "2xl": "3rem", "full": "9999px"},
+                    boxShadow: {
+                        'soft': '0px 18px 40px rgba(112, 144, 176, 0.12)',
+                        'card': '0px 3px 20px rgba(112, 144, 176, 0.08)',
+                    }
+                },
+            },
+        }
+    </script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 1, 'wght' 500, 'GRAD' 0, 'opsz' 24;
+        }
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #F4F7FE; 
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #A3AED0; 
+            border-radius: 10px;
+        }
+        .dark ::-webkit-scrollbar-track {
+            background: #1a2847;
+        }
+        .dark ::-webkit-scrollbar-thumb {
+            background: #4a5f7f;
+        }
+        html {
+            scroll-snap-type: y proximity;
+            scroll-behavior: smooth;
+        }
+        @media (min-height: 700px) and (min-width: 1024px) {
+            html {
+                scroll-snap-type: y mandatory;
+            }
+        }
+        *, *::before, *::after {
+            scroll-behavior: smooth !important;
+        }
+        body {
+            -webkit-overflow-scrolling: touch;
+        }
+        section, footer {
+            scroll-snap-align: start;
+            scroll-snap-stop: always;
+        }
+        .animate-slide-up {
+            animation: slideUp 0.6s ease-out forwards;
+        }
+        @keyframes slideUp {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .glass {
+            background: rgba(255, 255, 255, 0.35);
+            backdrop-filter: blur(20px) saturate(180%);
+            -webkit-backdrop-filter: blur(20px) saturate(180%);
+            border: 1px solid rgba(255, 255, 255, 0.5);
+            box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.15), inset 0 1px 0 0 rgba(255, 255, 255, 0.6);
+        }
+        .dark .glass {
+            background: rgba(36, 45, 82, 0.55);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.2), inset 0 1px 0 0 rgba(255, 255, 255, 0.15);
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(20px) saturate(180%);
+            -webkit-backdrop-filter: blur(20px) saturate(180%);
+            border: 1px solid rgba(255, 255, 255, 0.7);
+            box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.1);
+        }
+        .dark .glass-card {
+            background: rgba(36, 45, 82, 0.8);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3);
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+        @keyframes expandDown {
+            from { opacity: 0; transform: scale(0.85) translateY(-40px); filter: blur(10px); }
+            to { opacity: 1; transform: scale(1) translateY(0); filter: blur(0); }
+        }
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+    <script>
+        if (localStorage.getItem('color-theme') === 'dark') {
+            document.documentElement.classList.add('light')
+        } else {
+            document.documentElement.classList.remove('light')
+        }
+    </script>
+</head>
+<body class="bg-[#F4F7FE] dark:bg-[#1a2847] text-text-main font-sans antialiased overflow-x-hidden selection:bg-primary selection:text-white relative">
+    <div class="fixed top-0 left-0 w-full h-full overflow-hidden -z-10 pointer-events-none">
+        <div class="absolute top-[-10%] left-[-10%] w-[40%] h-[40%] bg-primary/20 rounded-full blur-[120px] animate-pulse"></div>
+        <div class="absolute bottom-[-10%] right-[-10%] w-[40%] h-[40%] bg-success/15 rounded-full blur-[120px] animate-pulse" style="animation-duration: 4s"></div>
+        <div class="absolute top-[20%] right-[-5%] w-[30%] h-[30%] bg-warning/10 rounded-full blur-[100px]"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="glass dark:glass rounded-2xl md:rounded-full px-3 sm:px-5 md:px-8 py-2 sm:py-2.5 md:py-3 flex items-center justify-between w-full max-w-[98%] sm:max-w-[95%] xl:max-w-7xl transition-all duration-300 shadow-lg shadow-primary/5 dark:shadow-primary/10 fixed top-0 left-0 right-0 z-50 m-2 sm:m-3 md:m-4 left-1/2 -translate-x-1/2">
+        <div class="flex items-center gap-3 sm:gap-4 min-w-fit">
+            <a href="../index.html" class="flex items-center gap-3 no-underline">
+                <img src="./logo/medstocky.png" alt="Medstocksy logo" class="h-9 sm:h-10 md:h-11 w-auto rounded-md shadow-sm"/>
+                <div class="flex flex-col leading-none">
+                    <span class="text-sm sm:text-base md:text-lg lg:text-xl font-black tracking-tight text-text-main dark:text-white">Medstocksy</span>
+                    <span class="text-[7px] sm:text-[8px] md:text-[9px] font-bold uppercase tracking-widest" style="background: linear-gradient(135deg, #7B5CFA 0%, #6A4DE6 50%, #4F3CC9 100%); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; color: transparent;">Pharmacy Tech</span>
+                </div>
+            </a>
+        </div>
+
+        <div class="hidden lg:flex items-center gap-6 xl:gap-10">
+            <a class="text-xs xl:text-sm font-semibold text-text-muted hover:text-primary transition-all duration-300 hover:scale-105 relative group whitespace-nowrap" href="../index.html">
+                Home
+                <span class="absolute bottom-0 left-0 w-0 h-0.5 bg-gradient-to-r from-primary to-success group-hover:w-full transition-all duration-300"></span>
+            </a>
+        </div>
+
+        <div class="flex items-center gap-1.5 sm:gap-2 md:gap-3 ml-auto sm:ml-4">
+            <button id="theme-toggle" class="p-1.5 sm:p-2 md:p-2.5 rounded-lg md:rounded-xl glass dark:glass text-text-main dark:text-white hover:text-primary hover:bg-white/50 dark:hover:bg-white/10 transition-all duration-300 group shrink-0">
+                <span id="theme-toggle-dark-icon" class="material-symbols-outlined hidden text-lg sm:text-xl group-hover:scale-125 transition-transform">dark_mode</span>
+                <span id="theme-toggle-light-icon" class="material-symbols-outlined hidden text-lg sm:text-xl group-hover:scale-125 transition-transform">light_mode</span>
+            </button>
+
+            <a href="../index.html" class="bg-gradient-to-r from-primary to-primary/80 hover:from-blue-600 hover:to-primary text-white px-3 sm:px-4 md:px-5 lg:px-7 py-1.5 sm:py-2 md:py-2.5 lg:py-3 rounded-full text-[10px] sm:text-xs md:text-sm font-bold transition-all hover:scale-110 active:scale-95 shadow-lg shadow-primary/40 hover:shadow-primary/60 flex items-center gap-1 lg:gap-1.5 shrink-0 whitespace-nowrap">
+                <span class="material-symbols-outlined text-base sm:text-lg">launch</span>
+                <span class="hidden sm:inline">Get Started</span>
+            </a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="min-h-[50vh] flex items-center justify-center pt-32 md:pt-24 pb-12 md:pb-16 px-4 md:px-8">
+        <div class="max-w-[95%] xl:max-w-7xl mx-auto w-full text-center">
+            <div class="space-y-4 md:space-y-6 animate-slide-up">
+                <div class="inline-flex items-center gap-2 px-3 md:px-4 py-1 rounded-full glass text-primary dark:text-blue-300 text-[10px] md:text-[11px] font-bold uppercase tracking-widest">
+                    <span class="w-1.5 h-1.5 md:w-2 md:h-2 rounded-full bg-primary animate-pulse"></span>
+                    Legal Documentation
+                </div>
+                <h1 class="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-black leading-tight sm:leading-[1.1] tracking-tighter text-text-main dark:text-white">
+                    Privacy &<span style="background: linear-gradient(135deg, #7B5CFA 0%, #6A4DE6 50%, #4F3CC9 100%); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; color: transparent;"> Policy</span>
+                </h1>
+                <p class="text-sm md:text-base lg:text-lg text-text-muted dark:text-gray-300 leading-relaxed max-w-2xl mx-auto font-medium opacity-90">
+                    We take your privacy seriously. Learn how we collect, use, and protect your data.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Content Section -->
+    <section class="py-12 md:py-16 lg:py-20 px-4 md:px-8">
+        <div class="max-w-4xl mx-auto">
+            <div class="glass-card rounded-3xl p-8 md:p-12">
+                <div class="space-y-8 text-text-main dark:text-gray-300">
+                    <!-- Information We Collect -->
+                    <div class="pb-8 border-b border-gray-200 dark:border-gray-700 last:border-b-0 last:pb-0">
+                        <div class="flex items-start gap-4 mb-4">
+                            <div class="p-3 rounded-lg bg-primary/10 dark:bg-primary/20 flex-shrink-0">
+                                <span class="material-symbols-outlined text-primary">database</span>
+                            </div>
+                            <div class="flex-1">
+                                <h2 class="text-2xl font-bold text-text-main dark:text-white mb-4">Information We Collect</h2>
+                                <p class="mb-4">When you use Medstocksy, we collect information necessary to provide our services, including account details, business information, and usage data.</p>
+                                
+                                <div class="space-y-4 ml-4">
+                                    <div class="flex gap-3">
+                                        <span class="text-success flex-shrink-0 mt-0.5">✓</span>
+                                        <div>
+                                            <h3 class="font-semibold text-text-main dark:text-white">Account Information</h3>
+                                            <p class="text-sm text-text-muted dark:text-gray-400">Name, email, phone number, business name, business address, and account preferences.</p>
+                                        </div>
+                                    </div>
+                                    <div class="flex gap-3">
+                                        <span class="text-success flex-shrink-0 mt-0.5">✓</span>
+                                        <div>
+                                            <h3 class="font-semibold text-text-main dark:text-white">Patient & Customer Data</h3>
+                                            <p class="text-sm text-text-muted dark:text-gray-400">Names, contact information, and transaction history (only as stored by you in your Medstocksy account).</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Cookies & Tracking -->
+                    <div class="pb-8 border-b border-gray-200 dark:border-gray-700 last:border-b-0 last:pb-0">
+                        <div class="flex items-start gap-4 mb-4">
+                            <div class="p-3 rounded-lg bg-warning/10 dark:bg-warning/20 flex-shrink-0">
+                                <span class="material-symbols-outlined text-warning">policy</span>
+                            </div>
+                            <div class="flex-1">
+                                <h2 class="text-2xl font-bold text-text-main dark:text-white mb-4">Cookies & Tracking</h2>
+                                <p>We use cookies to enhance user experience, remember preferences, and analyze platform usage. You can disable cookies in your browser settings, but this may limit functionality.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Log Information -->
+                    <div class="pb-8 border-b border-gray-200 dark:border-gray-700 last:border-b-0 last:pb-0">
+                        <div class="flex items-start gap-4 mb-4">
+                            <div class="p-3 rounded-lg bg-primary/10 dark:bg-primary/20 flex-shrink-0">
+                                <span class="material-symbols-outlined text-primary">description</span>
+                            </div>
+                            <div class="flex-1">
+                                <h2 class="text-2xl font-bold text-text-main dark:text-white mb-4">Log Information</h2>
+                                <p>Our servers automatically log IP addresses, browser types, pages visited, and access times to improve platform security and performance.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Data Security & Privacy -->
+                    <div class="pb-8 border-b border-gray-200 dark:border-gray-700 last:border-b-0 last:pb-0">
+                        <div class="flex items-start gap-4 mb-4">
+                            <div class="p-3 rounded-lg bg-success/10 dark:bg-success/20 flex-shrink-0">
+                                <span class="material-symbols-outlined text-success">security</span>
+                            </div>
+                            <div class="flex-1">
+                                <h2 class="text-2xl font-bold text-text-main dark:text-white mb-4">Data Security & Privacy</h2>
+                                <p>We use industry-standard encryption and security protocols to protect your data. All data is stored securely on our servers, and we comply with Indian data protection laws including the Digital Personal Data Protection Act, 2023.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Important Note -->
+                    <div class="mt-12 p-6 rounded-2xl bg-gradient-to-r from-primary/5 to-success/5 border border-primary/20 dark:border-primary/30">
+                        <div class="flex gap-3">
+                            <span class="text-primary flex-shrink-0 mt-0.5">ℹ️</span>
+                            <div>
+                                <p class="font-semibold text-text-main dark:text-white mb-2">Important Notice</p>
+                                <p class="text-sm text-text-muted dark:text-gray-300">By using Medstocksy, you consent to our collection and use of information as described in this policy. We are committed to protecting your privacy and complying with all applicable laws.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="relative py-12 md:py-14 lg:py-16 px-4 md:px-8 pb-8 md:pb-10 bg-gradient-to-b from-white via-blue-50/30 to-purple-50/20 dark:from-surface-dark dark:via-blue-900/10 dark:to-purple-900/10">
+        <div class="absolute inset-0 overflow-hidden pointer-events-none -z-10">
+            <div class="absolute top-0 right-0 w-96 h-96 bg-gradient-to-br from-purple-200/20 to-pink-200/10 rounded-full blur-3xl -translate-y-1/2 translate-x-1/3"></div>
+            <div class="absolute bottom-0 left-0 w-80 h-80 bg-gradient-to-tr from-blue-200/15 to-purple-200/10 rounded-full blur-3xl translate-y-1/2 -translate-x-1/4"></div>
+        </div>
+
+        <div class="max-w-[95%] xl:max-w-7xl mx-auto relative z-10">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 md:gap-10 lg:gap-12 mb-10 pb-10 border-b border-gray-200/60 dark:border-white/10">
+                <div class="flex flex-col items-start gap-6">
+                    <div class="flex items-center gap-2 sm:gap-3 md:gap-4">
+                        <img src="./logo/medstocky.png" alt="Medstocksy logo" class="h-8 w-8 sm:h-10 sm:w-10 md:h-12 md:w-12 lg:h-14 lg:w-14 rounded-lg hover:scale-110 transition-transform duration-300"/>
+                        <span class="text-base sm:text-lg md:text-xl lg:text-2xl font-black text-text-main dark:text-white">Medstocksy</span>
+                    </div>
+                    <div class="flex items-center gap-3 flex-wrap">
+                        <a href="#" class="w-10 h-10 rounded-full border-2 border-purple-200 dark:border-purple-400/30 hover:border-purple-400 dark:hover:border-purple-400 flex items-center justify-center text-purple-600 dark:text-purple-300 hover:bg-purple-50 dark:hover:bg-purple-900/20 transition-all duration-300 hover:scale-110 group" title="Instagram">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zM5.838 12a6.162 6.162 0 1 1 12.324 0 6.162 6.162 0 0 1-12.324 0zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm4.965-10.322a1.44 1.44 0 1 1 2.881.001 1.44 1.44 0 0 1-2.881-.001z"/></svg>
+                        </a>
+                        <a href="#" class="w-10 h-10 rounded-full border-2 border-purple-200 dark:border-purple-400/30 hover:border-purple-400 dark:hover:border-purple-400 flex items-center justify-center text-purple-600 dark:text-purple-300 hover:bg-purple-50 dark:hover:bg-purple-900/20 transition-all duration-300 hover:scale-110" title="LinkedIn">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.225 0z"/></svg>
+                        </a>
+                        <a href="mailto:contact@medstocksy.com" class="w-10 h-10 rounded-full border-2 border-purple-200 dark:border-purple-400/30 hover:border-purple-400 dark:hover:border-purple-400 flex items-center justify-center text-purple-600 dark:text-purple-300 hover:bg-purple-50 dark:hover:bg-purple-900/20 transition-all duration-300 hover:scale-110" title="Email">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+                        </a>
+                        <a href="#" class="w-10 h-10 rounded-full border-2 border-purple-200 dark:border-purple-400/30 hover:border-purple-400 dark:hover:border-purple-400 flex items-center justify-center text-purple-600 dark:text-purple-300 hover:bg-purple-50 dark:hover:bg-purple-900/20 transition-all duration-300 hover:scale-110" title="Facebook">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+                        </a>
+                        <a href="#" class="w-10 h-10 rounded-full border-2 border-purple-200 dark:border-purple-400/30 hover:border-purple-400 dark:hover:border-purple-400 flex items-center justify-center text-purple-600 dark:text-purple-300 hover:bg-purple-50 dark:hover:bg-purple-900/20 transition-all duration-300 hover:scale-110" title="WhatsApp">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.67-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.076 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421-7.403h-.004a9.87 9.87 0 00-5.031 1.378c-3.055 2.044-4.948 5.486-4.948 9.028 0 1.33.226 2.618.67 3.846l-1.052 3.849 3.947-1.029c1.211.642 2.581.967 4.013.967h.004c5.45 0 9.869-4.43 9.869-9.869 0-2.631-.997-5.09-2.813-6.944-1.817-1.853-4.243-2.874-6.855-2.874"/></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="flex flex-col gap-6">
+                    <h4 class="text-sm font-bold text-text-main dark:text-white uppercase tracking-wider">Resources</h4>
+                    <div class="flex flex-col gap-3">
+                        <a href="privacy.html" class="text-sm text-text-muted dark:text-gray-400 hover:text-purple-600 dark:hover:text-purple-300 transition-all duration-300 font-medium hover:translate-x-1 inline-block">Privacy Policy</a>
+                        <a href="terms.html" class="text-sm text-text-muted dark:text-gray-400 hover:text-purple-600 dark:hover:text-purple-300 transition-all duration-300 font-medium hover:translate-x-1 inline-block">Terms of Service</a>
+                        <a href="cancellation.html" class="text-sm text-text-muted dark:text-gray-400 hover:text-purple-600 dark:hover:text-purple-300 transition-all duration-300 font-medium hover:translate-x-1 inline-block">Refund & Cancellation</a>
+                        <a href="blog.html" class="text-sm text-text-muted dark:text-gray-400 hover:text-purple-600 dark:hover:text-purple-300 transition-all duration-300 font-medium hover:translate-x-1 inline-block">Blogs</a>
+                    </div>
+                </div>
+
+                <div class="flex flex-col gap-6">
+                    <h4 class="text-sm font-bold text-text-main dark:text-white uppercase tracking-wider">Contact</h4>
+                    <div class="flex flex-col gap-4">
+                        <a href="#" class="flex items-start gap-3 group">
+                            <div class="w-5 h-5 rounded-lg bg-gradient-to-br from-purple-200 to-pink-200 dark:from-purple-500/30 dark:to-pink-500/30 flex items-center justify-center flex-shrink-0 mt-0.5 group-hover:scale-110 transition-transform">
+                                <svg class="w-3 h-3" fill="currentColor" viewBox="0 0 20 20" style="background: linear-gradient(135deg, #7B5CFA 0%, #6A4DE6 50%, #4F3CC9 100%); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent;"><path fill-rule="evenodd" d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z" clip-rule="evenodd"/></svg>
+                            </div>
+                            <div class="flex flex-col">
+                                <p class="text-xs font-bold text-text-muted dark:text-gray-400 uppercase tracking-wide">Location</p>
+                                <p class="text-sm text-text-muted dark:text-gray-400 group-hover:text-purple-600 dark:group-hover:text-purple-300 transition-colors">Lucknow, India</p>
+                            </div>
+                        </a>
+                        <a href="tel:+918881865349" class="flex items-start gap-3 group">
+                            <div class="w-5 h-5 rounded-lg bg-gradient-to-br from-purple-200 to-pink-200 dark:from-purple-500/30 dark:to-pink-500/30 flex items-center justify-center flex-shrink-0 mt-0.5 group-hover:scale-110 transition-transform">
+                                <svg class="w-3 h-3" fill="currentColor" viewBox="0 0 20 20" style="background: linear-gradient(135deg, #7B5CFA 0%, #6A4DE6 50%, #4F3CC9 100%); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent;"><path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773c.058.3.102.605.102.924 0 1.69.956 3.16 2.363 3.915.1.056.206.106.312.152 1.407.756 2.364 2.225 2.364 3.915 0 .319-.044.624-.102.924l1.548.773a1 1 0 01.54 1.06l-.74 4.435a1 1 0 01-.986.836H3a1 1 0 01-1-1V3z"/></svg>
+                            </div>
+                            <div class="flex flex-col">
+                                <p class="text-xs font-bold text-text-muted dark:text-gray-400 uppercase tracking-wide">Phone</p>
+                                <p class="text-sm text-text-muted dark:text-gray-400 group-hover:text-purple-600 dark:group-hover:text-purple-300 transition-colors">+91 88818 65349</p>
+                            </div>
+                        </a>
+                                <svg class="w-3 h-3" fill="currentColor" viewBox="0 0 20 20" style="background: linear-gradient(135deg, #7B5CFA 0%, #6A4DE6 50%, #4F3CC9 100%); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent;"><path d="M2.003 5.884L10 9.882l7.997-3.998A2 2 0 0016 4H4a2 2 0 00-1.997 1.884z"/><path d="M18 8.118l-8 4-8-4V14a2 2 0 002 2h12a2 2 0 002-2V8.118z"/></svg>
+                            </div>
+                            <div class="flex flex-col">
+                                <p class="text-xs font-bold text-text-muted dark:text-gray-400 uppercase tracking-wide">Email</p>
+                                <p class="text-sm text-text-muted dark:text-gray-400 group-hover:text-purple-600 dark:group-hover:text-purple-300 transition-colors break-all">contact@medstocksy.com</p>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="flex flex-col gap-6">
+                    <h4 class="text-sm font-bold text-text-main dark:text-white uppercase tracking-wider">Services</h4>
+                    <div class="flex flex-col gap-3">
+                        <a href="#" class="text-sm text-text-muted dark:text-gray-400 hover:text-purple-600 dark:hover:text-purple-300 transition-all duration-300 font-medium hover:translate-x-1 inline-block">Inventory Management</a>
+                        <a href="#" class="text-sm text-text-muted dark:text-gray-400 hover:text-purple-600 dark:hover:text-purple-300 transition-all duration-300 font-medium hover:translate-x-1 inline-block">Direct Alert</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="h-[1px] bg-gradient-to-r from-transparent via-gray-300/50 dark:via-white/10 to-transparent mb-8"></div>
+
+            <div class="flex flex-col gap-8 items-center">
+                <div class="flex flex-col sm:flex-row items-center justify-center gap-2 sm:gap-3 md:gap-4">
+                    <img src="./logo/medstocky.png" alt="Medstocksy logo" class="h-10 w-10 sm:h-12 sm:w-12 md:h-16 md:w-16 lg:h-20 lg:w-20 rounded-lg flex-shrink-0"/>
+                    <h4 class="text-3xl sm:text-4xl md:text-5xl lg:text-7xl font-black text-text-main dark:text-white text-center sm:text-left">Medstocksy</h4>
+                </div>
+                <div class="flex flex-col md:flex-row justify-center items-center gap-4 text-xs md:text-sm text-center">
+                    <p class="text-text-muted dark:text-gray-400 font-medium">© 2026 Medstocksy Private Limited. All rights reserved.</p>
+                    <p class="text-text-muted dark:text-gray-400 font-medium">Crafted by <span class="text-purple-600 dark:text-purple-300 font-bold">Medstocksy</span> | Powered by <span class="bg-gradient-to-r from-purple-600 to-pink-600 dark:from-purple-400 dark:to-pink-400 bg-clip-text text-transparent font-bold">Intelligence & Intuition</span></p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        var themeToggleBtn = document.getElementById('theme-toggle');
+        var themeToggleDarkIcon = document.getElementById('theme-toggle-dark-icon');
+        var themeToggleLightIcon = document.getElementById('theme-toggle-light-icon');
+
+        if (document.documentElement.classList.contains('dark')) {
+            themeToggleLightIcon.classList.remove('hidden');
+        } else {
+            themeToggleDarkIcon.classList.remove('hidden');
+        }
+
+        themeToggleBtn.addEventListener('click', function() {
+            themeToggleDarkIcon.classList.toggle('hidden');
+            themeToggleLightIcon.classList.toggle('hidden');
+
+            if (localStorage.getItem('color-theme')) {
+                if (localStorage.getItem('color-theme') === 'light') {
+                    document.documentElement.classList.add('dark');
+                    localStorage.setItem('color-theme', 'dark');
+                } else {
+                    document.documentElement.classList.remove('dark');
+                    localStorage.setItem('color-theme', 'light');
+                }
+            } else {
+                if (document.documentElement.classList.contains('dark')) {
+                    document.documentElement.classList.remove('dark');
+                    localStorage.setItem('color-theme', 'light');
+                } else {
+                    document.documentElement.classList.add('dark');
+                    localStorage.setItem('color-theme', 'dark');
+                }
+            }
+        });
+    </script>
+</body>
+</html>

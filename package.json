@@ -1,0 +1,19 @@
+{
+  "name": "medstocksy-landing",
+  "version": "1.0.0",
+  "description": "MedStocksy Landing Page - Pharmacy CRM & Inventory Management",
+  "scripts": {
+    "dev": "serve .",
+    "build": "echo 'Static site - no build required'",
+    "start": "serve ."
+  },
+  "keywords": [
+    "pharmacy",
+    "crm",
+    "inventory",
+    "medstocksy",
+    "landing-page"
+  ],
+  "author": "MedStocksy Team",
+  "license": "MIT"
+}

@@ -1,0 +1,20 @@
+User-agent: *
+Allow: /
+
+# Sitemap location
+Sitemap: https://medstocksy.in/sitemap.xml
+
+# Favicon for search engines
+# This helps search engines display your site icon
+# The favicon is located at: https://medstocksy.in/dashboard/pages/medstocky.png
+
+# Disallow certain file types that shouldn't be indexed
+Disallow: /*.json$
+Disallow: /*.txt$
+
+# Allow all pages to be crawled
+Allow: /dashboard/
+Allow: /dashboard/pages/
+
+# Crawl delay (optional - reduces server load)
+Crawl-delay: 10
